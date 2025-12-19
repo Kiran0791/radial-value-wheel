@@ -1,0 +1,27 @@
+{
+    "name": "radial-value-wheel",
+    "version": "1.0.0",
+    "description": "A reusable rounded radial value wheel component for React",
+    "main": "dist/index.js",
+    "module": "dist/index.js",
+    "files": [
+        "dist"
+    ],
+    "keywords": [
+        "react",
+        "radial",
+        "wheel",
+        "chart",
+        "d3",
+        "svg"
+    ],
+    "peerDependencies": {
+        "react": ">=16.8"
+    },
+    "dependencies": {
+        "d3-shape": "^3.2.0"
+    },
+    "scripts": {
+        "build": "babel src --out-dir dist --copy-files"
+    }
+}
